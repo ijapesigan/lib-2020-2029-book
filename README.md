@@ -1,7 +1,7 @@
 lib-2020-2029-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-04 04:08:52
+2026-12-06 03:18:49
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -16,6 +16,14 @@ Ivan Jacob Agaloos Pesigan
 
 <div id="refs" class="references csl-bib-body hanging-indent"
 data-entry-spacing="0" data-line-spacing="2">
+
+<div id="ref-AmericanPsychologicalAssociation-2020" class="csl-entry">
+
+American Psychological Association. (2020). *Publication manual of the
+American Psychological Association* (7th ed.). American Psychological
+Association. <https://doi.org/10.1037/0000165-000>
+
+</div>
 
 <div id="ref-Chalmers-Cervin-Medvedev-2025" class="csl-entry">
 
@@ -35,6 +43,22 @@ of structural equation modeling* (2nd ed.). The Guilford Press.
 
 </div>
 
+<div id="ref-Everitt-2021" class="csl-entry">
+
+Everitt, B. S. (2021). *Medical statistics from a to z: A guide for
+clinicians and medical students* (3rd ed.). Cambridge University Press.
+<https://doi.org/10.1017/9781108919739>
+
+</div>
+
+<div id="ref-Fay-Brittain-2022" class="csl-entry">
+
+Fay, M. P., & Brittain, E. H. (2022). *Statistical hypothesis testing in
+context: Reproducibility, inference, and science*. Cambridge University
+Press. <https://doi.org/10.1017/9781108528825>
+
+</div>
+
 <div id="ref-Gates-Chow-Molenaar-2023" class="csl-entry">
 
 Gates, K. M., Chow, S.-M., & Molenaar, P. C. M. (2023). *Intensive
@@ -49,6 +73,13 @@ Geffner, H., Dechter, R., & Halpern, J. Y. (Eds.). (2022).
 *Probabilistic and causal inference: The works of Judea Pearl* (1st ed.,
 Vol. 36). Association for Computing Machinery.
 <https://doi.org/10.1145/3501714>
+
+</div>
+
+<div id="ref-Hadd-Rodgers-2021" class="csl-entry">
+
+Hadd, A., & Rodgers, J. L. (2021). *Understanding correlation matrices*.
+SAGE Publications, Inc. <https://doi.org/10.4135/9781071878613>
 
 </div>
 
@@ -93,6 +124,14 @@ Vanhasbroeck, N., Ariens, S., Tuerlinckx, F., & Loossens, T. (2021).
 Computational models for affect dynamics. In C. E. Waugh & P. Kuppens
 (Eds.), *Affect dynamics* (pp. 213–260). Springer International
 Publishing. <https://doi.org/10.1007/978-3-030-82965-0_10>
+
+</div>
+
+<div id="ref-Verma-Verma-2020" class="csl-entry">
+
+Verma, J. P., & Verma, P. (2020). *Determining sample size and power in
+research studies: A manual for researchers*. Springer Singapore.
+<https://doi.org/10.1007/978-981-15-5204-5>
 
 </div>
 
