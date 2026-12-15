@@ -1,7 +1,7 @@
 lib-2020-2029-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:35:12
+2026-12-15 20:07:27
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -40,6 +40,25 @@ Chow, S.-M., Losardo, D., Park, J. J., & Molenaar, P. C. M. (2023).
 Continuous-time dynamic models: Connections to structural equation
 models and other discrete-time models. In R. H. Hoyle (Ed.), *Handbook
 of structural equation modeling* (2nd ed.). The Guilford Press.
+
+</div>
+
+<div id="ref-Chow-You-Clouthier-2020" class="csl-entry">
+
+Chow, S.-M., You, D., & Clouthier, T. (2020). A regime-switching (RS)
+framework for formulating multi-phase linear and nonlinear growth curve
+models. In H. Jiao & R. W. Lissitz (Eds.), *Innovative psychometric
+modeling and methods* (pp. 193–234). Information Age Publishing.
+<https://doi.org/10.1108/978-1-64802-224-120251011>
+
+</div>
+
+<div id="ref-Driver-Voelkle-2021" class="csl-entry">
+
+Driver, C. C., & Voelkle, M. C. (2021). Hierarchical continuous time
+modeling. In J. F. Rauthmann (Ed.), *The handbook of personality
+dynamics and processes* (pp. 887–908). Academic Press.
+<https://doi.org/10.1016/b978-0-12-813995-0.00034-0>
 
 </div>
 
