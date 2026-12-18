@@ -1,7 +1,7 @@
 lib-2020-2029-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-15 20:10:19
+2026-12-18 00:20:49
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -119,6 +119,14 @@ reviews of interventions: Version 6.5 (updated august 2024)*. Cochrane.
 
 </div>
 
+<div id="ref-Medvedev-Krageloh-Siegert-etal-2025" class="csl-entry">
+
+Medvedev, O. N., Krägeloh, C. U., Siegert, R. J., & Singh, N. N. (Eds.).
+(2025). *Handbook of assessment in mindfulness research*. Springer
+Nature Switzerland. <https://doi.org/10.1007/978-3-031-47219-0>
+
+</div>
+
 <div id="ref-MyinGermeys-Kuppens-2026" class="csl-entry">
 
 Myin-Germeys, I., & Kuppens, P. (Eds.). (2026). *The open handbook of
@@ -151,6 +159,13 @@ Publishing. <https://doi.org/10.1007/978-3-030-82965-0_10>
 Verma, J. P., & Verma, P. (2020). *Determining sample size and power in
 research studies: A manual for researchers*. Springer Singapore.
 <https://doi.org/10.1007/978-981-15-5204-5>
+
+</div>
+
+<div id="ref-Waugh-Kuppens-2021" class="csl-entry">
+
+Waugh, C. E., & Kuppens, P. (Eds.). (2021). *Affect dynamics*. Springer
+International Publishing. <https://doi.org/10.1007/978-3-030-82965-0>
 
 </div>
 
